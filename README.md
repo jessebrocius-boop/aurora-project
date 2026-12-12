@@ -21,6 +21,8 @@ This project is licensed under the MIT License. See the `LICENSE` file for detai
 * **The Brosius Derivation:** Details the $V \propto E^3$ volumetric divergence constraints.
 * **Provisional Patent:** Quantum subspace stabilization architecture (USPTO 63/974,447).
 * **Academic Registry:** ORCID 0009-0005-1466-0282.
+* **Zenodo Preprint — Toward a Mechanistic Ledger in $Cl(3,1)$ manifolds:** [DOI: 10.5281/zenodo.22681035](https://doi.org/10.5281/zenodo.22681035).
+* **Zenodo Preprint — Verified Grid-Edge Demand Response:** [DOI: 10.5281/zenodo.23873791](https://doi.org/10.5281/zenodo.23873791).
 * **Simulation Data:** Logochrono-Alpha validation runs.
 
 ## Ecosystem Repositories
